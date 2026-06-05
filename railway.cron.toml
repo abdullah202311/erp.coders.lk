@@ -1,0 +1,3 @@
+[deploy]
+startCommand = "chmod +x ./railway/run-cron.sh && sh ./railway/run-cron.sh"
+restartPolicyType = "ALWAYS"
