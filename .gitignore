@@ -1,0 +1,28 @@
+# Ignore local and generated dependencies
+/node_modules
+/vendor
+/public/build
+/public/hot
+/storage/*.key
+/storage/logs/*.log
+/storage/framework/views/*.php
+/storage/framework/cache/data/*
+/storage/framework/sessions/*
+/storage/framework/testing/*
+
+# Local IDE and OS files
+/.phpunit.result.cache
+/.idea
+/.fleet
+/.vscode
+/.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Laravel cache artifacts
+/bootstrap/cache/*.php
+!/bootstrap/cache/.gitignore
